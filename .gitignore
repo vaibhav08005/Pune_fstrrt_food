@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+backend/.venv/
+backend/street_food.db
+backend/scripts/add_items_script.py
+backend/scripts/add_poha.py
+backend/scripts/fix_litti_chokha_url.py
+backend/scripts/fix_maggi_url.py
+
+# Flutter
+flutter_app/.dart_tool/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+flutter_app/build/
+flutter_app/ios/Flutter/Generated.xcconfig
+flutter_app/ios/Flutter/flutter_export_environment.sh
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# App Data
+.gemini/
+brain/
